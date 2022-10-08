@@ -1,7 +1,11 @@
 
-### IT115 Wiki Assignment 
+## IT115 Wiki Assignment 
+***
+### Our group topic is on the different education paths between a bachelor's Degree, associate degree, Certificate, Code Camp and Self-Taught. For each topic we will go over which to choose and why. 
+
+
 
 
 #####  [Table of Contents](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Table-of-Contents)
-#####  [ADD Contact Us]
+
 #####  [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
