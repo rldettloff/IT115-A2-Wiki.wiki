@@ -63,9 +63,9 @@ Software engineering certificates are more affordable and take less time than de
                         4. New England Association of Schools and colleges, Inc., Commission on Institutions of Higher Education 
                           (NEASCCIHE)  			
                         5. Southern Association of Colleges and Schools, Commission on Colleges (SACS)
-  			6. Western Association of Schools and Colleges, Accrediting Commission for Community and Junior Colleges 				         
-                          (WASC-ACCJC)  	
-		        7. Western Association of Schools and Colleges, Accrediting Commission for Senior Colleges and Universities 				    
+                        6. Western Association of Schools and Colleges, Accrediting Commission for Community and Junior Colleges 				         
+                          (WASC-ACCJC) 
+ 	                7. Western Association of Schools and Colleges, Accrediting Commission for Senior Colleges and Universities 				    
                           (WASC-ACSCU) 
 	
 
