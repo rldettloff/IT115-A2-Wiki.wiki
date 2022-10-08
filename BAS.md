@@ -26,7 +26,7 @@ Roles that someone with a bachelor’s degree may be prepared for are:
 *Computer Systems Analyst
 * -Information Security Analyst
 
-On average, a person who completes a bachelor's degree in a technology-related field can expect to earn at least $68,000 at their first job.
+On average, a person who completes a bachelor's degree in a technology-related field can expect to earn a minimum of $68,000 at their first job.
 
 Once a student has completed a bachelor’s degree, there are options for further education. An advanced degree such as a Masters or PHD in Computer Science and other technologies will provide even more opportunities.
 
