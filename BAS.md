@@ -7,23 +7,23 @@ Entry/Eligibility into most bachelors degree programs require that students have
 
 ## Benefits of having a bachelor’s degree:
 
-* -Increased confidence when applying for jobs.
-* -More time in school means more networking/socializing opportunities with others that   have the same interests.
-* -Wider variety of job choices upon graduation.
-* -Higher starting salary. 
-* -Easier career advancement.
-* -More opportunities for advancement.
+* Increased confidence when applying for jobs.
+* More time in school means more networking/socializing opportunities with others that   have the same interests.
+* Wider variety of job choices upon graduation.
+* Higher starting salary. 
+* Easier career advancement.
+* More opportunities for advancement.
 
 
 ## Career options and average starting pay for new graduates:
 
 Roles that someone with a bachelor’s degree may be prepared for are:
 
-* -Database Administrator
-* -Software Developer
-* -Software Engineer
-* -Computer Network Architect
-* -Computer Systems Analyst
+* Database Administrator
+* Software Developer
+* Software Engineer
+* Computer Network Architect
+*Computer Systems Analyst
 * -Information Security Analyst
 
 On average, a person who completes a bachelor's degree in a technology-related field can expect to earn at least $68,000 at their first job.
