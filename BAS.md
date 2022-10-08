@@ -1,1 +1,35 @@
-### 
+### Why choose a BAS or BACS degree?
+
+Earning a Bachelor of Applied Science degree in computer science or other technology fields can provide valuable skills for anyone interested in pursuing a career in technology. While a degree is not necessary for many entry-level jobs, earning a degree can open opportunities for students, both while they are in school and after graduation. Most programs require an average of four years of study and provide a wide variety of classes to help students choose their future career path.
+
+Entry/Eligibility into most bachelors degree programs require that students have received a high school diploma or complete a General Educational Development Test for high school equivalency.
+
+
+## Benefits of having a bachelor’s degree:
+
+-Increased confidence when applying for jobs.
+-More time in school means more networking/socializing opportunities with others that   have the same interests.
+-Wider variety of job choices upon graduation.
+-Higher starting salary. 
+-Easier career advancement.
+-More opportunities for advancement.
+
+
+## Career options and average starting pay for new graduates:
+
+Roles that someone with a bachelor’s degree may be prepared for are:
+
+-Database Administrator
+-Software Developer
+-Software Engineer
+-Computer Network Architect
+-Computer Systems Analyst
+-Information Security Analyst
+
+On average, a person who completes a bachelor's degree in a technology-related field can expect to earn at least $68,000 at their first job.
+
+Once a student has completed a bachelor’s degree, there are options for further education. An advanced degree such as a Masters or PHD in Computer Science and other technologies will provide even more opportunities.
+
+
+
+
