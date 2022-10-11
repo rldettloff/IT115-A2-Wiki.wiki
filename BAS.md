@@ -30,6 +30,18 @@ On average, a person who completes a bachelor's degree in a technology-related f
 
 Once a student has completed a bachelor’s degree, there are options for further education. An advanced degree such as a Masters or PHD in Computer Science and other technologies will provide even more opportunities.
 
+## Tuition Cost
+The costs associated with earning a bachelor’s degree vary greatly depending on where or how a person chooses to study. The total tuition cost to study can range anywhere from just under $5,000 to over $100,000, with most universities costing the most.
+
+## Some notable computer science  programs:
+
+[University of the People](https://www.uopeople.edu/programs/online-bachelors/computer-science/)
+
+[Bellevue College](https://www.bellevuecollege.edu/cs/)
+
+[University of Washington](https://www.cs.washington.edu/)
+
+
 
 
 
