@@ -12,5 +12,6 @@
 
 #####  [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
 
-![great programming quotes](https://user-images.githubusercontent.com/114546927/195228756-037fdbfc-cdba-4569-8007-a7e8ee8c58a3.jpg)
+
+![EuOLkajWYAEjF4o](https://user-images.githubusercontent.com/114546927/195228839-618f3a2c-b33e-49f8-8f10-6ed50abb6a3c.jpg)
 
