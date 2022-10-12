@@ -6,3 +6,4 @@
 5. [Code Camp](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Code-Camp) - Ryder Dettloff
 6. [Self Taught](https://github.com/rldettloff/IT115-A2-Wiki/wiki/self-taught)
 7. [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
+8. [Contact Information](https://github.com/rldettloff/IT115-A2-Wiki/wiki/contact-information)
