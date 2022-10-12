@@ -1,4 +1,5 @@
 # Software Engineering Certificates
+![](https://www.interviewbit.com/blog/wp-content/uploads/2021/11/Software-Engineer.png)
 
 Software engineering certificates are for high school or college graduates interested in careers in information technology, software engineering, or computer science. They prepare graduates for higher degrees in the field and entry-level jobs as computer programmers, web designers, and network administrators.
 
