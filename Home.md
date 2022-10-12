@@ -8,4 +8,6 @@
 
 #####  [Table of Contents](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Table-of-Contents)
 
+#####  [Contacts Information](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Contacts-Information)
+
 #####  [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
