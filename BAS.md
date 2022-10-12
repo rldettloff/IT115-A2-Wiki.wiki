@@ -4,6 +4,9 @@ Earning a Bachelor of Applied Science degree in computer science or other techno
 
 Entry/Eligibility into most bachelors degree programs require that students have received a high school diploma or complete a General Educational Development Test for high school equivalency.
 
+![image](https://user-images.githubusercontent.com/93103705/195234276-fb63fe8c-9475-40af-a7e1-85ada5b765c5.png)
+[Research.com](https://research.com/degrees/computer-science-degree)
+
 
 ## Benefits of having a bachelor’s degree:
 
