@@ -69,4 +69,6 @@ Software engineering certificates are more affordable and take less time than de
 
 - Sate Authorization: For online programs from a different sate, make sure the program participates in the National Council for State Authorization Reciprocity Agreements (NC-SARA). 
 
-- Career Services: Decent software engineering certificate programs provide resources for employment such as resume workshop, mock interviews, job fairs, assistance for internship, and further education opportunities.   
+- Career Services: Decent software engineering certificate programs provide resources for employment such as resume workshop, mock interviews, job fairs, assistance for internship, and further education opportunities.  
+
+![](https://fidisys.com/static/4291258240a34d2eea80aec0272dc508/29114/happy-coding.png)
