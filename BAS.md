@@ -42,7 +42,6 @@ The costs associated with earning a bachelor’s degree vary greatly depending o
 [University of Washington](https://www.cs.washington.edu/)
 
 
-![big-demand-computer-science](https://user-images.githubusercontent.com/93103705/195231856-12f4bc1f-532a-4f52-bbf9-387980f10c5f.png)
 
 
 
