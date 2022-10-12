@@ -5,3 +5,4 @@
 4. [Certificate](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Certificate)
 5. [Code Camp](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Code-Camp)
 6. [Self Taught](https://github.com/rldettloff/IT115-A2-Wiki/wiki/self-taught)
+7. [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
