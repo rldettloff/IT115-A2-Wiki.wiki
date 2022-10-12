@@ -2,7 +2,7 @@
 1. [Home](https://github.com/rldettloff/IT115-A2-Wiki/wiki)
 2. [AAS](https://github.com/rldettloff/IT115-A2-Wiki/wiki/AAS) -Keith Salo
 3. [BAS](https://github.com/rldettloff/IT115-A2-Wiki/wiki/BAS)
-4. [Certificate](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Certificate)
+4. [Certificate](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Certificate) - Yapa Bigford
 5. [Code Camp](https://github.com/rldettloff/IT115-A2-Wiki/wiki/Code-Camp) - Ryder Dettloff
 6. [Self Taught](https://github.com/rldettloff/IT115-A2-Wiki/wiki/self-taught)
 7. [References & Resources](https://github.com/rldettloff/IT115-A2-Wiki/wiki/References-&-Resources)
