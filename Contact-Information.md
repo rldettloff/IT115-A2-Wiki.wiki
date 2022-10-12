@@ -6,4 +6,6 @@ Keith Salo Link to: [Github](https://github.com/keithsalo)
 
 Marissa Dashen Link to: [Github](https://github.com/marissadashen)
 
+Yapa Bigford Link to: [Github](https://github.com/ybigford)
+
 
