@@ -11,23 +11,24 @@ Both undergraduate and graduate certificates roughly require 15-20 credits and u
 
 
 ## Admission Process and Requirements
+- Applicants are usually required to submit an application with resume, statement of purpose, school transcripts, letters of recommendation, and application fee.
 
-	- Applicants are usually required to submit an application with resume, statement of purpose, school transcripts, letters of recommendation, and application fee.
+- High school degree or GED certificate is usually required for undergraduate certificate application. A bachelor's degree is typically required for a graduate certificate applicant.  
 
-	- High school degree or GED certificate is usually required for undergraduate certificate application. A bachelor's degree is typically required for a graduate certificate applicant.  
+- SAT or ACT scores may be required in some schools for undergraduate certificate program. GRE or GMAT scores may also be required for graduate certificates.
 
-	- SAT or ACT scores may be required in some schools for undergraduate certificate program. GRE or GMAT scores may also be required for graduate certificates.
+- Undergraduate and graduate certificate programs typically require a minimum 2.75-3.0 GPA for admission.
 
-	- Undergraduate and graduate certificate programs typically require a minimum 2.75-3.0 GPA for admission.
 
 
 
 ## Common courses in software engineering certificate programs are 
-	- Introduction to Programming
-	- C++
-	- User Interface design
-	- Software Development Life Cycle (SDLC)
-	- Blockchain Application
+- Introduction to Programming
+- C++
+- User Interface design
+- Software Development Life Cycle (SDLC)
+- Blockchain Application
+	
 
 
 
@@ -53,28 +54,19 @@ Software engineering certificates are more affordable and take less time than de
 
 
 ## Followings are what to consider when choosing the right software engineering certificate program:
+- Accreditation:
 
-	- Accreditation:
+- Make sure the program is accredited form one of the 7 official International Accreditors:
 
-		Make sure the program is accredited form one of the 7 official International Accreditors:
-
-			1.  Middle States Association of Colleges and Schools, Commission on Higher Education (MSA)  			
-                        2. Northwest Commission on Colleges and Universities (NWCCU)  			
-                        3. North Central Association of Colleges and Schools, Higher Learning Commission (NCA-HLC)  			
-                        4. New England Association of Schools and colleges, Inc., Commission on Institutions of Higher Education 
-                          (NEASCCIHE)  			
-                        5. Southern Association of Colleges and Schools, Commission on Colleges (SACS)
-                        6. Western Association of Schools and Colleges, Accrediting Commission for Community and Junior Colleges 				         
-                          (WASC-ACCJC) 
-                        7. Western Association of Schools and Colleges, Accrediting Commission for Senior Colleges and Universities 				    
-                          (WASC-ACSCU) 
+1.  Middle States Association of Colleges and Schools, Commission on Higher Education (MSA)  			
+2. Northwest Commission on Colleges and Universities (NWCCU)  			
+3. North Central Association of Colleges and Schools, Higher Learning Commission (NCA-HLC)  			
+4. New England Association of Schools and colleges, Inc., Commission on Institutions of Higher Education (NEASCCIHE)  			
+5. Southern Association of Colleges and Schools, Commission on Colleges (SACS)
+6. Western Association of Schools and Colleges, Accrediting Commission for Community and Junior Colleges (WASC-ACCJC) 
+7. Western Association of Schools and Colleges, Accrediting Commission for Senior Colleges and Universities (WASC-ACSCU) 
 	
 
-	- Sate Authorization: For online programs from a different sate, make sure the program participates in the National Council for State Authorization Reciprocity Agreements (NC-SARA). 
+- Sate Authorization: For online programs from a different sate, make sure the program participates in the National Council for State Authorization Reciprocity Agreements (NC-SARA). 
 
-	- Career Services: Decent software engineering certificate programs provide resources for employment such as resume workshop, mock interviews, job fairs, assistance for internship, and further education opportunities.   
-
-
-
-
-
+- Career Services: Decent software engineering certificate programs provide resources for employment such as resume workshop, mock interviews, job fairs, assistance for internship, and further education opportunities.   
