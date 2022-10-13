@@ -8,6 +8,8 @@ Being a self-taught programmer does not entail skipping school or adhering to a 
 
 
 ## Advantages of Self-Taught
+* You can participate in relevant exchange and teamwork initiatives.
+
 
 
 
