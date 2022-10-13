@@ -1,7 +1,7 @@
 
 ## BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...Which One To Choose And Why
 ***
-> Our group topic is on the different education paths between a bachelor's Degree, associate degree, Certificate, Code Camp and Self-Taught. For each topic we will go over which to choose and why. 
+> Our group topic is on the different education paths between a Bachelor's Degree, Associate degree, Certificate, Code Camp, and Self-Taught. For each topic, we will go over which to choose and why. 
 
 
 
