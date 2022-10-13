@@ -9,13 +9,16 @@ Being a self-taught programmer does not entail skipping school or adhering to a 
 
 ## Advantages of Self-Taught
 * You can participate in relevant exchange and teamwork initiatives
+
 ** Some colleges and universities have affiliations and run work/study programs. Others, on the other hand, enroll in study-travel exchange programs and attend colleges overseas.
 For instance, one of the institutions in Hong Kong Polytechnic University. It works well with the design school there. As a result, it inspires cooperative projects and programs in industries including engineering, manufacturing, and textiles.
 * It's less pricey
+
 ** The inability to pay for college or university attendance while yet wanting to learn anything is one reason why people decide to teach themselves. Because they may not live close to a college and would have to drive a long distance to study, or because they must live in an apartment rather than with their family for free - besides, tuition can be pricey - people occasionally decide to pursue self-taught education.
 The self-taught study is more affordable than a college education. You don’t have to pay for tuition, books, and teaching materials.
 You can gain practical skills that employers value. However, it depends on what skill(s) you want to learn.
 * Learn Entrepreneurship
+
 ** Because it demands a lot of discipline and determination, being self-taught also teaches you a lot about entrepreneurship. When you are self-taught, no one makes you learn anything, and there are no time constraints. You won't do anything if you don't set and meet deadlines for yourself.
 Even if you don't know how to do something, you must be inventive because you have no one to turn to for assistance. You simply need to solve the problem or come up with the solution on your own. You'll need to either give up on your endeavor or find a different way to get the answer if you can't locate it online.
 
