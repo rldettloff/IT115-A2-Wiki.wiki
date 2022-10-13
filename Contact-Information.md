@@ -8,6 +8,6 @@ Marissa Dashen Link to: [Github](https://github.com/marissadashen)
 
 Yapa Bigford Link to: [Github](https://github.com/ybigford)
 
-Zubair Mell Link to: [Github](https://github.com/ZoubairMell)
+Zoubair Mell Link to: [Github](https://github.com/ZoubairMell)
 
 
