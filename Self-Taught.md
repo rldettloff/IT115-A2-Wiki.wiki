@@ -50,8 +50,11 @@ Even formal education, at its best, should equip students for a lifetime of self
 After reading the foregoing, one thing you must have realized about self-taught programming is that there are no restrictions on you, be they time constraints, curricula, or anything else. Since nobody is there to stop you, you are free to go as far into the world of programming as you choose! Yes, failure is a part of the self-taught programming journey, and the process requires a lot of hard work and effort. But this journey's destination is unmatched! Whatever path you pick, whether it is self-taught programming or any other degree or course, keep in mind that success always depends on hard effort, and if you give it your all, then will undoubtedly succeed.
 ### Self-taught websites 
 https://selftaught1.teachable.com/
+
 https://www.khanacademy.org/
+
 https://www.udemy.com/
+
 
 
 
