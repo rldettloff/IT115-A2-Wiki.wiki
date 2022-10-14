@@ -36,10 +36,22 @@ In the US, the Department of Education is in charge of regulating formal educati
 
 Everything a pupil learns in a formal classroom comes from books and other educational materials created specifically to educate students. To maintain consistency in their education and training, all teachers are similarly qualified and licensed to educate children, and they are the same teachers the pupils will interact with daily.
 * Limitations of Formal Education
+
 The high cost of a college education is a significant deterrent for many people from enrolling in one. A college degree will also be an asset. Let's say you don't have the money to go to college and earn the degree you want. In that situation, you are not granted this wonderful benefit.
 
 You can't make a decision by yourself, the speed of a college education is different, and sometimes it's hard to adjust. Additionally, because you are constantly being watched, you are unable to make your own decisions.
+## GO FOR SELF-TAUGHT
+In some ways, even formal education and training include some degree of self-teaching; in the end, a teacher can do nothing more than recommend and promote a course of study and, at best, relieve students of part of the burden of locating trustworthy sources of information. You must ultimately master the art of self-education.
 
+Formal education may be too time-consuming or expensive to pursue if you are currently employed or have interests outside of the classroom. But that doesn't mean you have to give up on the idea of learning; history is replete with notable examples of people who learned things on their own.
+
+Even formal education, at its best, should equip students for a lifetime of self-directed learning; now that we have the Internet and other forms of mass communication at our disposal, there’s really no reason not to follow your muse, wherever it may lead.
+
+After reading the foregoing, one thing you must have realized about self-taught programming is that there are no restrictions on you, be they time constraints, curricula, or anything else. Since nobody is there to stop you, you are free to go as far into the world of programming as you choose! Yes, failure is a part of the self-taught programming journey, and the process requires a lot of hard work and effort. But this journey's destination is unmatched! Whatever path you pick, whether it is self-taught programming or any other degree or course, keep in mind that success always depends on hard effort, and if you give it your all, then will undoubtedly succeed.
+### Self-taught websites 
+https://selftaught1.teachable.com/
+https://www.khanacademy.org/
+https://www.udemy.com/
 
 
 
