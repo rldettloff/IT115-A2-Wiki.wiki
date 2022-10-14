@@ -1,4 +1,7 @@
 # Why Choose Self-Taught? 
+![self-taught-e52610e7f049c6b97d27f06d5b9d9524a3674fb5](https://user-images.githubusercontent.com/114712222/195738338-4cdd26da-e730-4afe-a379-c58ac696d917.png)
+
+
 Self-Taught is having knowledge or skills acquired by one's own efforts without formal instruction. A person who is self-taught or self-educated relies on themselves rather than a conventional educational setting. You can also hire tutors or lecturers to help you learn new information, understand concepts, or hone your talents. You can take control of your education and explore in-depth information by being self-taught.
 
 A college degree used to be the only requirement for employment in the majority of respectable businesses in the past. Intelligent businesses now hire people without degrees. They contend that anyone with an interest in entering the workforce can learn how to be an effective leader on their own, opening up new career prospects.
