@@ -21,6 +21,19 @@ You can gain practical skills that employers value. However, it depends on what 
 
  Because it demands a lot of discipline and determination, being self-taught also teaches you a lot about entrepreneurship. When you are self-taught, no one makes you learn anything, and there are no time constraints. You won't do anything if you don't set and meet deadlines for yourself.
 Even if you don't know how to do something, you must be inventive because you have no one to turn to for assistance. You simply need to solve the problem or come up with the solution on your own. You'll need to either give up on your endeavor or find a different way to get the answer if you can't locate it online.
+* Personalized Self-Study
+
+Self-study allows you the freedom you need whether you work better at night than during the day or if you prefer to learn in smaller chunks rather than in lengthy sessions. With a traditional course, you are constrained by the instructor's timetable and methods of instruction, unlike an online course. If you're unsuccessful with it, it might be discouraging and demotivating.
+However, you must be self-motivated since no one will nag you if you don't show up for a class or do your homework, and no one will yell at you if you don't. To study hard and learn as much as you can, you must be able to inspire yourself.
+Self-taught is one of the most common paths taken by the majority of people. However, there's another type of education you can follow called Formal education.
+## What is Formal Education? 
+Formal education offers students a precise curriculum that is developed especially for them to equip them with the skills they need to be prepared for the workforce. A group of people is brought closer together through formal schooling, giving them the credentials needed to join the force.
+
+Formal education is a disciplined, methodical type of education. This is the instruction of a specified caliber given to students by qualified instructors. Organizations oversee formal education in a nation to ensure that it is standardized and that all educational institutions (such as schools, colleges, and universities) abide by these standards.
+
+In the US, the Department of Education is in charge of regulating formal education across all states. The Department of Education does not always have to manage problems that may occur in schools; there are school districts and school boards to oversee schools on a smaller scale.
+
+Everything a pupil learns in a formal classroom comes from books and other educational materials created specifically to educate students. To maintain consistency in their education and training, all teachers are similarly qualified and licensed to educate children, and they are the same teachers the pupils will interact with daily.
 
 
 
