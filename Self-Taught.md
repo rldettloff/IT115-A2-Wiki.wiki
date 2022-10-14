@@ -36,7 +36,9 @@ In the US, the Department of Education is in charge of regulating formal educati
 
 Everything a pupil learns in a formal classroom comes from books and other educational materials created specifically to educate students. To maintain consistency in their education and training, all teachers are similarly qualified and licensed to educate children, and they are the same teachers the pupils will interact with daily.
 * Limitations of Formal Education
+The high cost of a college education is a significant deterrent for many people from enrolling in one. A college degree will also be an asset. Let's say you don't have the money to go to college and earn the degree you want. In that situation, you are not granted this wonderful benefit.
 
+You can't make a decision by yourself, the speed of a college education is different, and sometimes it's hard to adjust. Additionally, because you are constantly being watched, you are unable to make your own decisions.
 
 
 
